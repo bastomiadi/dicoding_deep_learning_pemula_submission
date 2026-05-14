@@ -1,0 +1,10 @@
+google_play_scraper
+imblearn
+matplotlib
+nltk
+numpy
+pandas
+Sastrawi
+scikit_learn
+seaborn
+tensorflow

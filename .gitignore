@@ -1,0 +1,9 @@
+# Exclude all .zip files anywhere in the repo
+#*.zip
+intel-image-classification.zip
+
+# Exclude all contents inside a specific subdirectory
+# Replace 'subdir_name' with your actual folder name
+submission-cnn/dataset/*
+
+
