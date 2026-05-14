@@ -1,1 +1,1 @@
-![KELULUESAN](kelulusan.png)
+![SUBMISSION](submission.png)
